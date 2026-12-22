@@ -5,4 +5,4 @@ pandas==2.2.3
 pytorch-lightning==2.6.1
 tokenizers==0.22.1
 torch==2.13.0
-transformers==5.10.0
+transformers==5.25.0
